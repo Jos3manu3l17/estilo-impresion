@@ -1,0 +1,36 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #e0e0e0;
+  color: #333;
+  text-align: center;
+}
+
+.tarjeta {
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+  width: 250px;
+  margin: 20px auto;
+  padding: 15px;
+}
+
+.tarjeta img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+@media print {
+  body {
+    background: white;       
+    color: black;             
+  }
+
+  .tarjeta {
+    box-shadow: none;        
+    border: 1px solid black; 
+  }
+
+  footer {
+    display: none;      
+  }
+}
